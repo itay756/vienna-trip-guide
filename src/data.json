@@ -1,0 +1,208 @@
+{
+  "itinerary": [
+    {
+      "id": "day1",
+      "title": "יום 1 — לב האימפריה",
+      "pois": [
+        {
+          "id": "stephansdom",
+          "name": "קתדרלת זנקט שטפן (Stephansdom)",
+          "description": "התחילו בסמל העיר המרשים ביותר. טיפסו על המגדל הדרומי לנוף פנורמי על גגות וינה. חקרו את הפנים הגותי ואת קטקומבות ההבסבורג שמתחת לכנסייה.",
+          "address": "Stephansplatz 3",
+          "time": "בוקר",
+          "coords": [48.2084, 16.3731],
+          "type": "sight"
+        },
+        {
+          "id": "graben",
+          "name": "גרבן וקולמרקט (Graben & Kohlmarkt)",
+          "description": "טיילו ברחובות להולכי רגל האלגנטיים הפורצים ממקום שטפן — מקושטים בפסלי ברוק, בוטיקים יוקרתיים ועמוד המגפה הבארוקי.",
+          "address": "Graben",
+          "time": "בוקר",
+          "coords": [48.2086, 16.3688],
+          "type": "sight"
+        },
+        {
+          "id": "hofburg",
+          "name": "ארמון הופבורג (Hofburg)",
+          "description": "מעון ההבסבורגים הקיסרי במרכז העיר. בקרו בדירות הקיסריות, מוזיאון סיסי (המוקדש לקיסרית אליזבת) ואוסף הכסף הקיסרי. בית הרכיבה הספרדי נמצא כאן גם — בדקו אם יש אימוני בוקר.",
+          "address": "Michaelerkuppel",
+          "time": "סוף הבוקר",
+          "coords": [48.2076, 16.3660],
+          "type": "sight"
+        },
+        {
+          "id": "kunstmuseum",
+          "name": "מוזיאון ההיסטוריה של האמנות (Kunsthistorisches Museum)",
+          "description": "אחד ממוזיאוני האמנות הגדולים באירופה. האוסף המצרי, העתיקות היווניות והציורים הישנים (ורמיר, ברויגל, רפאל) הם שיאי הביקור. הכיפה הגדולה לבדה שווה את הביקור.",
+          "address": "Maria-Theresien-Platz",
+          "time": "אחר הצהריים",
+          "coords": [48.2038, 16.3618],
+          "type": "sight"
+        },
+        {
+          "id": "burggarten",
+          "name": "גן בורגגרטן (Burggarten)",
+          "description": "טיול רגוע בגן הקיסרי. חפשו את פסל מוצרט המפורסם ואת בית הפרפרים בסגנון אר נובו.",
+          "address": "Burggarten",
+          "time": "אחר הצהריים",
+          "coords": [48.2045, 16.3653],
+          "type": "sight"
+        },
+        {
+          "id": "naschmarkt",
+          "name": "נאשמרקט (Naschmarkt)",
+          "description": "לשתייה או חטיף לפני הארוחה. שוק הפתח האגדי של וינה — עיינו בדוכנים עם גבינות, בשרים, תבלינים ותוצרת אוסטרית. כדאי לבקר לפני 18:00.",
+          "address": "Naschmarkt",
+          "time": "ערב",
+          "coords": [48.1985, 16.3619],
+          "type": "food"
+        }
+      ]
+    },
+    {
+      "id": "day2",
+      "title": "יום 2 — תרבות וגנים",
+      "pois": [
+        {
+          "id": "belvedere",
+          "name": "ארמון בלוודר (Belvedere) והגנים",
+          "description": "המתחם הבארוקי המרהיב מכיל את אוסף האמנות הגדול ביותר של אוסטריה. הבלוודר העליון מציג את \"הנשיקה\" של קלימט — חובה לראות. הגנים הרשמיים המחברים את הבלוודר העליון והתחתון הם מרהיבים.",
+          "address": "Prinz-Eugen-Straße 27",
+          "time": "בוקר",
+          "coords": [48.1915, 16.3807],
+          "type": "sight"
+        },
+        {
+          "id": "stadtpark",
+          "name": "שטאדטפארק (Stadtpark)",
+          "description": "הפארק הציבורי הראשון של וינה, בית לפסל יוהאן שטראוס המוזהב. טיול נפלא לאורך נהר וין.",
+          "address": "Stadtpark",
+          "time": "סוף הבוקר",
+          "coords": [48.2043, 16.3803],
+          "type": "sight"
+        },
+        {
+          "id": "opera",
+          "name": "האופרה הממלכתית של וינה (Wiener Staatsoper)",
+          "description": "גם אם אינכם צופים בהצגה, הסיור המודרך חושף את הפנים המרהיב. בדקו את לוח המופעים — כרטיסי עמידה זמינים במחיר נמוך ביום ההצגה.",
+          "address": "Opernring 2",
+          "time": "אחר הצהריים",
+          "coords": [48.2029, 16.3690],
+          "type": "sight"
+        },
+        {
+          "id": "ringstrasse",
+          "name": "טיול ברינגשטראסה (Ringstraße)",
+          "description": "צעדו לאורך השדרה הגדולה המקיפה את מרכז העיר, ליד בניין הפרלמנט, ראטהאוס (בית העירייה), בורגתאטר וכנסיית הווטיב — כולם נבנו בסגנון ההיסטוריציסטי המפואר של המאה ה-19.",
+          "address": "Ringstraße",
+          "time": "אחר הצהריים",
+          "coords": [48.2104, 16.3592],
+          "type": "sight"
+        },
+        {
+          "id": "prater",
+          "name": "פראטר וגלגל הענק (Prater & Riesenrad)",
+          "description": "גשו לפארק פראטר לסיבוב על גלגל הענק האייקוני (Riesenrad) שנבנה ב-1897. נוף מרהיב ופינה של וינה הישנה.",
+          "address": "Riesenradplatz 1",
+          "time": "אחר הצהריים המאוחרות",
+          "coords": [48.2166, 16.3957],
+          "type": "sight"
+        }
+      ]
+    }
+  ],
+  "restaurants": {
+    "ribs": [
+      {
+        "id": "zum_wohl_ribs",
+        "name": "Zum Wohl",
+        "description": "פאב גסטרו פופולרי עם צלעות חזיר מצוינות ובירה עלית",
+        "address": "Währinger Str. 16",
+        "coords": [48.2168, 16.3601],
+        "type": "ribs"
+      },
+      {
+        "id": "holy_moly_bbq",
+        "name": "Holy Moly BBQ",
+        "description": "מסעדת BBQ אמריקאית, צלעות מעושנות לאט, אווירה קז'ואלית",
+        "address": "מספר סניפים",
+        "coords": [48.2082, 16.3738],
+        "type": "ribs"
+      },
+      {
+        "id": "rivers_bbq",
+        "name": "Rivers BBQ",
+        "description": "אמריקאי מקורי, צלעות טובות ותוספות במרכז העיר",
+        "address": "Schottengasse 1",
+        "coords": [48.2132, 16.3644],
+        "type": "ribs"
+      },
+      {
+        "id": "vollpension",
+        "name": "Café-Restaurant Vollpension",
+        "description": "בישול בית אוסטרי עשיר, מנות חזיר בסגנון צלעות",
+        "address": "Schleifmühlgasse 16",
+        "coords": [48.1963, 16.3646],
+        "type": "ribs"
+      }
+    ],
+    "schnitzel": [
+      {
+        "id": "figlmuller_back",
+        "name": "Figlmüller Bäckerstraße",
+        "description": "השניצל המפורסם ביותר בוינה, מנות ענקיות — הזמינו מקום מראש",
+        "address": "Bäckerstraße 6",
+        "coords": [48.2091, 16.3756],
+        "type": "schnitzel"
+      },
+      {
+        "id": "figlmuller_woll",
+        "name": "Figlmüller Wollzeile",
+        "description": "מיקום פיגלמולר המקורי, אייקוני לא פחות",
+        "address": "Wollzeile 5",
+        "coords": [48.2085, 16.3762],
+        "type": "schnitzel"
+      },
+      {
+        "id": "poschl",
+        "name": "Gasthaus Pöschl",
+        "description": "גסטהאוס וינאי מסורתי, שניצל וינר מצוין",
+        "address": "Weihburggasse 17",
+        "coords": [48.2069, 16.3743],
+        "type": "schnitzel"
+      },
+      {
+        "id": "zum_wohl_schnitzel",
+        "name": "Zum Wohl",
+        "description": "שניצל נהדר לצד תפריט הצלעות",
+        "address": "Währinger Str. 16",
+        "coords": [48.2168, 16.3601],
+        "type": "schnitzel"
+      },
+      {
+        "id": "plachutta",
+        "name": "Plachutta Wollzeile",
+        "description": "אגדי בזכות טאפלשפיץ, אבל השניצל מעולה גם כן",
+        "address": "Wollzeile 38",
+        "coords": [48.2079, 16.3811],
+        "type": "schnitzel"
+      },
+      {
+        "id": "meixners",
+        "name": "Meixner's Gastwirtschaft",
+        "description": "מועדף על המקומיים, מנות נדיבות, ללא תמחור תיירותי",
+        "address": "Buchengasse 64",
+        "coords": [48.1764, 16.3711],
+        "type": "schnitzel"
+      }
+    ]
+  },
+  "tips": [
+    "רכבת תחתית (U-Bahn): קווי U1 ו-U3 מכסים את רוב יום 1. U4 מחבר לאזור הבלוודר.",
+    "כרטיס עיר וינה (Vienna City Card): כולל תחבורה ציבורית ללא הגבלה + הנחות למוזיאונים — כדאי ל-2 ימים.",
+    "הזמינו מראש: פיגלמולר מתמלא מהר, במיוחד בסופי שבוע. הזמינו יום-יומיים מראש.",
+    "טיפ לשניצל: שניצל וינר אותנטי עשוי מעגל (Wiener Schnitzel); הגרסה מחזיר נקראת Schnitzel Wiener Art — שניהם טעימים.",
+    "קוד לבוש: חלק מהמסעדות והאופרה מצפים להופעה מכובדת בערב."
+  ]
+}
